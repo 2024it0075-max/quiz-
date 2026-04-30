@@ -1,0 +1,15 @@
+# Build files
+target/
+
+# Maven
+tools/
+*.jar
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
